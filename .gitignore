@@ -1,0 +1,16 @@
+# Android / Gradle build outputs
+**/build/
+**/.gradle/
+**/local.properties
+**/*.iml
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+*.hprof
+.cxx/
+captures/
+
+# Keep prebuilt APKs under release-apks/
+!release-apks/
+!release-apks/*.apk
