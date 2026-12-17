@@ -1,5 +1,7 @@
 # OriginOS 7 透明底第三方图标包（双风格工程合集）
 
+![OriginOS 7 透明底第三方图标包双风格预览](./assets/preview.png)
+
 适用于 vivo **OriginOS 7**（同时兼容标准 ADW / Nova / ColorOS 等第三方图标包协议）的安卓透明底异形图标包源码与预编译 APK 合集。
 
 两套图标包采用**独立包名（`applicationId`）**，可同时安装在手机上随时切换；全部图标均为去背景透明底 PNG（256×256），且已移除会触发 OriginOS 7 空白方框遮挡的 `iconback` / `iconmask` / `iconupon` 标签。
@@ -53,6 +55,8 @@ cd OriginOS_CatTransparentPack
 OriginOS-Transparent-IconPack/
 ├── .gitignore
 ├── README.md
+├── assets/
+│   └── preview.png                    # 双风格预览海报
 ├── release-apks/
 │   ├── OriginOS_CatTransparentPack_v2-debug.apk
 │   └── OriginOS_DoodleTransparentPack-debug.apk
